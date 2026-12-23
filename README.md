@@ -1,3 +1,6 @@
+<img width="2172" height="724" alt="amethyst-banner" src="https://github.com/user-attachments/assets/ef4258cc-9fbc-4ca4-a03b-e39f2d53e3f2" />
+
+
 <div align="center">
 
 # Alyssa Kafka | Labs
