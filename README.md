@@ -42,14 +42,16 @@ I enjoy exploring how systems work, why they fail, and how they can be made more
 
 ## Selected projects & research
 
+Current code samples: [script-samples](https://github.com/alyssakafkalabs/script-samples) — Python tools for CSV cleanup, file conversion, batch renaming, log summaries, and a configurable inbox pipeline.
+
 | Project | Focus |
 | :--- | :--- |
+| **[Script samples](https://github.com/alyssakafkalabs/script-samples)** | Beginner to advanced Python utilities with sample data and tests. |
 | **Digital Archive Recovery Tool** | Automated archive research and media resource analysis, with a local progress dashboard. |
 | **Digital Archaeology** | Independent OSINT research and community identification investigations. |
 | **Controlled Authentication Security Lab** | Studied authentication and session security in a self-owned, authorized test environment. |
 | **Web Security Academy** | Completed hands-on web application security labs through PortSwigger. |
 | **Discord Sticker Archive** | AI-assisted automation for organizing hundreds of digital assets. |
-| **Personal Web Applications** | Interactive productivity tools, clocks, calendars, and timers. |
 
 ## Currently exploring
 
